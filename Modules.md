@@ -7,11 +7,12 @@ The Integrity Check module adds the ability to create a scheduled task that repe
 
 Integrity Check only supports PowerShell 7+ as it uses Out-GridView to display results. 
 
+## RegKey - To be renamed
+The RegKey module gives Vynae the ability to scan the registry for items in HKLM/HKCU run and run once. These items are also traced back to the executable path. Additionally, RegKey can also be used to analyze temp files in Windows/Temp and compare them to a list of known-malicious hashes. Upon a match, Vynae will list the name and full path of the file, as well as the file hash and matched hash for manual verification. 
+
 ## TBA Version detection and Updater
 Module to detect the current version of PowerShell and upgrade to the most recent version. 
 
-## TBA Registry analysis
-Module that runs through registry keys looking for anomalies.
 
 ## TBA Network Monitor 
 Firewall and net connection analysis.
